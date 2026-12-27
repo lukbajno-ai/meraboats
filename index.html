@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-look="2" data-offline lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html data-offline lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>MeraBoats — Uno, Vela i Lido</title>
 <meta name="description" content="Poznaj łodzie Mera Uno, Vela i Lido. Porównaj modele, obejrzyj detale i dobierz układ pokładu, wykończenie oraz napęd w 3D."><style>
 @font-face{font-family:DM;src:url('asset0.ttf')}@font-face{font-family:Moda;src:url('asset1.ttf')}
@@ -354,10 +354,8 @@ html{background:#242523}
 @media(max-aspect-ratio:6/5){.opening .dimensions{margin:2vh 0 3vh}}
 @media(max-width:370px){.opening .dimensions{gap:12px}.dimensions div+div{padding-left:12px}.dimensions dd{font-size:16px}}
 </style>
-<style>@font-face{font-family:"Manrope";font-weight:100 900;unicode-range:U+0000-20FF,U+2200-FFFF;src:url(asset2.ttf)}@font-face{font-family:"Outfit";font-weight:100 900;unicode-range:U+0000-20FF,U+2200-FFFF;src:url(asset3.ttf)}@font-face{font-family:"Barlow Condensed";font-weight:600;unicode-range:U+0000-20FF,U+2200-FFFF;src:url(asset4.ttf)}
-html[data-look="1"]{--head:Manrope;--wt:500;--tracking:-.05em;--hero:7.8vw;--mobile:15.5vw;--caps:none;--body:Manrope}
-html[data-look="2"]{--head:Outfit;--wt:260;--tracking:.07em;--hero:5.85vw;--mobile:12.4vw;--caps:uppercase;--body:Outfit}
-html[data-look="3"]{--head:"Barlow Condensed";--wt:600;--tracking:.005em;--hero:9.1vw;--mobile:18vw;--caps:uppercase;--body:DM}
+<style>@font-face{font-family:"Manrope";font-display:swap;font-weight:100 900;unicode-range:U+0000-20FF,U+2200-FFFF;src:url(asset2.ttf)}@font-face{font-family:"Outfit";font-display:swap;font-weight:100 900;unicode-range:U+0000-20FF,U+2200-FFFF;src:url(asset3.ttf)}
+html:root{--head:Outfit;--wt:260;--tracking:.07em;--hero:5.85vw;--mobile:12.4vw;--caps:uppercase;--body:Outfit}
 #home,#profile,#panel{font-family:var(--body),Arial,sans-serif}
 :is(#home,#profile,#panel) :is(h1,h2,h3,.card .row,.stories button[data-story],caption,.nextBoat strong,.brief dd,nav.open a){
  font-family:var(--head),Arial,sans-serif;font-weight:var(--wt);letter-spacing:var(--tracking);text-transform:var(--caps);line-height:1.12}
@@ -371,13 +369,11 @@ html[data-look="3"]{--head:"Barlow Condensed";--wt:600;--tracking:.005em;--hero:
 .opening .dimensions dd{font-weight:400;font-variant-numeric:tabular-nums;margin-top:5px}
 #studio nav,#studio .pill,#allModels{font-size:clamp(14px,1.03vw,17px)}
 #studio .pill{font-weight:500}
-[data-look="2"] :is(#home,#profile) h2{font-size:clamp(27px,3.55vw,66px);letter-spacing:.04em}
-[data-look="2"] #home .card .row{font-size:clamp(24px,2.1vw,36px)}
-[data-look="2"] #home .stories button[data-story]{font-size:clamp(19px,1.6vw,32px);letter-spacing:.035em}
-[data-look="2"] #profile .lakeTitle h1{font-size:clamp(32px,3.3vw,60px)}
-[data-look="2"] #panel h2{font-size:26px}
-[data-look="3"] #studio .pill{border-radius:5px}
-[data-look="3"] #studio .opening .eyebrow{letter-spacing:.15em}
+:root :is(#home,#profile) h2{font-size:clamp(27px,3.55vw,66px);letter-spacing:.04em}
+:root #home .card .row{font-size:clamp(24px,2.1vw,36px)}
+:root #home .stories button[data-story]{font-size:clamp(19px,1.6vw,32px);letter-spacing:.035em}
+:root #profile .lakeTitle h1{font-size:clamp(32px,3.3vw,60px)}
+:root #panel h2{font-size:26px}
 @media(max-aspect-ratio:6/5){
  #studio .opening h1{font-size:min(var(--mobile),10svh);margin-bottom:1.5svh}
  #studio .opening .eyebrow{margin-bottom:1.6svh}
@@ -397,6 +393,17 @@ html[data-look="3"]{--head:"Barlow Condensed";--wt:600;--tracking:.005em;--hero:
 }
 @media(max-width:365px){#studio .logo{font-size:11px;letter-spacing:.19em}}
 @media(max-height:700px) and (orientation:portrait){.lakeView{height:56%}#studio:after{background:linear-gradient(#18191596,transparent 23%,transparent 37%,#222421 56%)}}
+/* Dane techniczne i opisy wyposażenia */
+#studio .dimensions, #boats .cardMeta, #comparison :is(th,td,p),
+#craft .story p, #samples, #storyCopy, #questions details p, #project,
+:root #profile .brief :is(dl,dt,dd,small,p), #profile .tourText p, #profile .outfit details,
+#panel :is(fieldset,label,legend,.item,.included,p,#choice,#stamp small){
+ font-family:Manrope,Arial,sans-serif;
+ font-variant-numeric:tabular-nums;
+}
+:root #profile .brief dd{font-weight:450;letter-spacing:-.035em;text-transform:none}
+#home .cardMeta{text-transform:none}
+#home .cardMeta a{font-family:Outfit,Arial,sans-serif}
 </style><div id="home"><main>
 <section id="studio">
 <header><a class="logo" href="#studio">MERABOATS</a><nav id="nav"><a href="#boats">Modele</a><a href="#craft">Materiały</a><a href="#insideBoat">Układ pokładu</a><a href="#questions">FAQ</a><a href="#request">Kontakt</a></nav><button class="pill" data-step="0">Konfigurator <span>↗</span></button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></header>
@@ -461,9 +468,7 @@ html[data-look="3"]{--head:"Barlow Condensed";--wt:600;--tracking:.005em;--hero:
  <aside><div class="row"><button id="back">← Wróć</button><small id="count"></small><button class="close" aria-label="Zamknij">×</button></div>
  <div class="tabs"></div><h2 id="heading" tabindex="-1"></h2><div id="inside"></div>
  <button id="next" class="pill solid"></button><button id="copy" class="pill">Kopiuj zestawienie</button><p id="status" role="status"></p></aside>
-</dialog><script type="module" src="app.js"></script><style>#fonts{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);z-index:99;display:flex;align-items:center;padding:5px;border:1px solid #fff4;background:#232524f5;border-radius:32px;box-shadow:0 3px 20px #0003}#fonts button{white-space:nowrap;padding:9px 16px;font:14px DM;color:#faf6ec;border-radius:28px}#fonts button[aria-pressed=true]{background:#faf6ec;color:#232524}@media(max-width:950px){#fonts{bottom:2px;padding:3px}#fonts button{font-size:12px;padding:6px 9px}#studio .opening{bottom:max(7%,47px)}#allModels{bottom:max(8%,52px)}}</style><div role="group" id="fonts" aria-label="Wybór kroju pisma"><button>Manrope</button><button>Outfit</button><button>Barlow Condensed</button></div><script>
-const buttons=[...document.querySelectorAll('#fonts button')];buttons.forEach((b,i)=>b.onclick=()=>{const el=document.elementFromPoint(innerWidth/2,innerHeight/3)?.closest('section');const y=el?.getBoundingClientRect().top;document.documentElement.dataset.look=i+1; if(el){void el.offsetWidth;document.fonts.ready.then(()=>scrollBy({top:el.getBoundingClientRect().top-y,behavior:'instant'}))}buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b))) });buttons[1].click()
-</script></html>
+</dialog><script type="module" src="app.js"></script></html>
 <!--Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

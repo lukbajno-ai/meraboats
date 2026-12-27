@@ -1,8 +1,8 @@
 # MeraBoats
 
-[Strona MeraBoats](https://meraboats.dusky-ridge-7332.chatgpt.site)
+[Strona MeraBoats](https://lukbajno-ai.github.io/meraboats/)
 
-Katalog modeli Uno, Vela i Lido z konfiguratorem 3D i porównaniem czcionek.
+Katalog modeli Uno, Vela i Lido z konfiguratorem 3D. Nagłówki i teksty główne korzystają z kroju Outfit, a dane techniczne z Manrope.
 
 ## Uruchomienie
 
