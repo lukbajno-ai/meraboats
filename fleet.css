@@ -48,3 +48,58 @@
 .catalogSpecs .grid{grid-template-columns:repeat(4,1fr)}
 @media(max-width:760px){.catalogSpecs .grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){#manifesto{background-image:linear-gradient(90deg,#181917e6,#18191796),url(media/atmosphere-dawn.jpg)}}
+
+/* Wspólne krawędzie tła strony głównej */
+#home {
+  --dusk: #222421;
+  --sand: #f6f3eb;
+  --slate: #323330;
+  --fade: clamp(105px, 13vw, 260px);
+}
+#home main > section.info {border-top:0}
+#home #studio::before {
+  display:block;
+  inset:auto 0 0;
+  height:22%;
+  z-index:-1;
+  mask-image:none;
+  filter:none;
+  background:linear-gradient(transparent, var(--dusk) 99%);
+  pointer-events:none;
+}
+#home #studio::after {
+  mask-image:linear-gradient(#000 78%,transparent);
+}
+#manifesto {
+  position:relative;
+  isolation:isolate;
+  padding-top:max(90px,10vw);
+  padding-bottom:calc(var(--fade) + 4vw);
+}
+#manifesto::before,#manifesto::after {
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  z-index:-1;
+  pointer-events:none;
+  height:clamp(125px,16vw,320px);
+  background:linear-gradient(var(--dusk) 1%,#222421ed 16%,#22242180 51%,#2224211c 83%,transparent);
+}
+#manifesto::after {
+  inset:auto 0 0;
+  height:var(--fade);
+  background:linear-gradient(transparent,#f3e5d710 15%,#f0e2d343 34%,#f1e7d99c 56%,#f6efe3e0 78%,var(--sand) 99%);
+}
+#home #boats {
+  padding-top:clamp(22px,3vw,60px);
+  background:var(--sand);
+}
+#home #how-it-works {
+  padding-top:calc(var(--fade) + 3vw);
+  background:linear-gradient(var(--sand) 1%,#eae5da 18%,#b4aea2 43%,#63635c 68%,#383934 90%,var(--slate)) top/100% var(--fade) no-repeat,var(--slate);
+}
+#home #request {background:linear-gradient(var(--slate),#242523) top/100% 160px no-repeat,#242523}
+@media(max-aspect-ratio:6/5){
+  #home #studio::before {display:none}
+  #home #studio::after {mask-image:none}
+}
