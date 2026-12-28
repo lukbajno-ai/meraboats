@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-offline lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>MeraBoats — Uno, Vela i Lido</title>
-<meta name="description" content="Poznaj łodzie Mera Uno, Vela i Lido. Porównaj modele, obejrzyj detale i dobierz układ pokładu, wykończenie oraz napęd w 3D."><style>
+<link rel="icon" href="data:,"><title>MeraBoats — Vela, Aurora i Sérénité</title>
+<meta name="description" content="Pompowane jachty MeraBoats. Poznaj modele Vela, Aurora i Sérénité, odkryj technologię drop-stitch i skonfiguruj Velę w 3D."><style>
 @font-face{font-family:DM;src:url('asset0.ttf')}@font-face{font-family:Moda;src:url('asset1.ttf')}
 *{box-sizing:border-box}html{scroll-behavior:smooth;--milk:#fff3df;--line:#faefd438;--green:#031f19;background:var(--green);color:var(--milk);font:16px DM,Arial,sans-serif}
 body,h1,h2,h3,p{margin:0}button,a{color:inherit;font:inherit;background:none;border:0;text-decoration:none;padding:0;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #ffc98b;outline-offset:5px}button:hover,a:hover{color:#ffdaa4}button{transition:.2s}
@@ -404,58 +404,39 @@ html:root{--head:Outfit;--wt:260;--tracking:.07em;--hero:5.85vw;--mobile:12.4vw;
 :root #profile .brief dd{font-weight:450;letter-spacing:-.035em;text-transform:none}
 #home .cardMeta{text-transform:none}
 #home .cardMeta a{font-family:Outfit,Arial,sans-serif}
-</style><div id="home"><main>
+</style><link rel="stylesheet" href="fleet.css"><div id="home"><main>
 <section id="studio">
-<header><a class="logo" href="#studio">MERABOATS</a><nav id="nav"><a href="#boats">Modele</a><a href="#craft">Materiały</a><a href="#insideBoat">Układ pokładu</a><a href="#questions">FAQ</a><a href="#request">Kontakt</a></nav><button class="pill" data-step="0">Konfigurator <span>↗</span></button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></header>
+<header><a class="logo" href="#studio">MERABOATS</a><nav id="nav"><a href="#manifesto">Manifest</a><a href="#fleet">Flota</a><a href="#how-it-works">Jak to działa</a><a href="#contact">Kontakt</a></nav><button class="pill" data-step="0">Konfigurator <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></header>
 <img class="lakeView" src="asset5.webp" alt="Mera Vela na spokojnej wodzie w popołudniowym słońcu" fetchpriority="high">
-<div class="opening"><div class="eyebrow">Kolekcja MeraBoats</div>
-<h1>Mera Vela</h1><p class="deckline">Otwarty pokład z leżanką dziobową</p>
-<dl class="dimensions" aria-label="Wymiary koncepcyjne"><div><dt>Długość</dt><dd>4,40 m</dd></div><div><dt>Szerokość</dt><dd>2,20 m</dd></div></dl>
-<a class="pill solid" id="heroVela" href="#vela">Poznaj model <span>↗</span></a></div>
-<a id="allModels" href="#boats">Kolekcja　↓</a>
-</section>
-<section class="info" id="boats">
-<div class="eyebrow">01　/　Kolekcja</div>
-<div class="splithead"><h2>Modele MeraBoats</h2><button class="under" id="compare" aria-expanded="false" aria-controls="comparison">Porównaj modele ＋</button></div>
-<div class="grid" id="cards"></div>
-<div id="comparison" hidden>
-<table><caption>Porównanie modeli koncepcyjnych</caption><thead><tr><th>Model</th><th>Uno</th><th>Vela</th><th>Lido</th></tr></thead>
-<tbody><tr><th>Długość</th><td>4,40 m</td><td>4,40 m</td><td>6,95 m</td></tr>
-<tr><th>Szerokość</th><td>2,20 m</td><td>2,20 m</td><td>2,95 m</td></tr>
-<tr><th>Burty</th><td>Pełne z oknami</td><td>Otwarte</td><td>Otwarte</td></tr>
-<tr><th>Dziób w standardzie</th><td>Ławka</td><td>Kanapa</td><td>Kanapa</td></tr>
-<tr><th>Wyróżnik</th><td>Osłonięte wnętrze</td><td>Otwarty widok</td><td>Narożnik ze stołem</td></tr></tbody></table>
-<p>Podane wymiary dotyczą projektów koncepcyjnych i mogą ulec zmianie po testach prototypów.</p></div>
-</section>
-<section id="craft" class="feature">
-<div class="photo"><img id="grain" alt="Zbliżenie na pasy wykończenia dachu i uchwyty Uno"><span>Uno　 /　 detal dachu</span></div>
-<div class="story"><div class="eyebrow">02　/　Materiały</div><h2>Pokład i dach</h2>
-<p>Okładzina o strukturze drewna występuje w trzech odcieniach. Dach może mieć takie samo wykończenie jak pokład lub jednolitą, matową powierzchnię w kolorze białym.</p>
-<div id="samples" aria-label="Wykończenie pokładu i dachu"></div>
-<button class="under" id="finishView">Zobacz w 3D ↗</button> <button class="under" id="sunView">Dach i fotowoltaika ↗</button></div></section>
-<section class="info" id="insideBoat"><div class="eyebrow">03　/　Na pokładzie</div>
-<h2>Układ pokładu</h2>
-<div class="feature"><div class="stories">
-<button data-story="0"><b>01</b> Pokład słoneczny</button>
-<button data-story="1"><b>02</b> Część jadalna</button>
-<button data-story="2"><b>03</b> Przejście na rufę</button>
-<p id="storyCopy" aria-live="polite"></p><button class="under" id="layout">Zobacz układ w 3D ↗</button>
-</div><div class="photo"><img id="aboard" loading="lazy" alt=""><span id="caption"></span></div></div></section>
-<section class="info answers" id="questions"><div><div class="eyebrow">04　/　FAQ</div><h2>Najczęstsze pytania</h2></div>
-<div><details open><summary>Co obejmuje wyposażenie standardowe?</summary><p>W każdym modelu przewidziano drabinkę kąpielową, zestaw cumowniczy oraz schowek. W zależności od układu rufy schowek znajduje się pod siedziskiem lub w osobnej skrzyni.</p></details>
-<details><summary>Jakie są warianty wykończenia dachu?</summary><p>Do wyboru jest okładzina w kolorze pokładu lub matowa biel. W obu wariantach można uwzględnić panel fotowoltaiczny. Wpływ koloru na temperaturę powierzchni wymaga potwierdzenia w testach.</p></details>
-<details><summary>Czy można wchodzić na dach?</summary><p>Nie. Dach nie jest dopuszczony do ruchu osób. Drabinka dachowa i zjeżdżalnia to propozycje koncepcyjne. Wymagają oceny nośności, mocowań, stateczności łodzi i odległości od silnika.</p></details>
-<details><summary>Jakie silniki można porównać?</summary><p>Konfigurator prezentuje silniki benzynowe Honda BF5 i BF10 oraz elektryczny ePropulsion Spirit 1.0 Plus. Przed montażem producent musi potwierdzić zgodność napędu z wybranym modelem łodzi.</p></details>
-<details><summary>Jak zapisać konfigurację?</summary><p>W ostatnim kroku konfiguratora możesz pobrać zestawienie wyposażenia lub skopiować je do schowka. Przeglądarka zachowa ostatni wybór na tym urządzeniu, jeśli pozwalają na to ustawienia prywatności.</p></details>
-<details><summary>Jak uzyskać wycenę?</summary><p>Wybierz model i wyposażenie. W sekcji „Kontakt” możesz dodać pytania o termin realizacji lub transport. Otwórz przygotowaną wiadomość w programie pocztowym, uzupełnij adres odbiorcy i wyślij zapytanie.</p></details></div></section>
-<section id="request" class="info"><div class="eyebrow">05　/　Kontakt</div><h2>Zapytaj o wycenę</h2>
-<div id="project"></div>
-<button class="under" data-step="0">Zmień konfigurację ↗</button>
-<div class="note"><label for="message">Dodatkowe informacje</label><textarea rows="3" id="message" maxlength="1800" placeholder="Planowany termin odbioru, miejsce dostawy lub pytania o wyposażenie…"></textarea>
-<div><button id="mail" class="pill solid">Przygotuj wiadomość ↗</button><button id="copyRequest" class="under">Kopiuj zapytanie</button></div>
-<p id="mailStatus" role="status">Przed wysłaniem wiadomości wpisz adres odbiorcy w programie pocztowym.</p></div>
+<div class="opening"><div class="eyebrow">Pompowane jachty premium</div>
+<h1>Morze tam,<br>dokąd je<br>zabierzesz.</h1>
+<p class="deckline">Jacht, który spakujesz do auta.<br>Bez mariny. Bez przyczepy.</p>
+<a class="pill solid" href="#fleet">Poznaj flotę <span>↓</span></a></div>
+<a id="allModels" href="#vela">Mera Vela　↗</a></section>
+<section id="manifesto"><div class="eyebrow">Nasza filozofia</div>
+<h2>Nie budujemy łodzi. Budujemy wolność, którą zabierasz ze sobą.</h2>
+<p>Bez mariny. Bez przyczepy. Bez opłat za zimowanie. Kadłub z dwuwarstwowego PVC po napompowaniu zyskuje sztywność dzięki technologii drop-stitch. Po rejsie pakujesz go do auta i zabierasz tam, gdzie jest woda.</p></section>
+<section id="boats" class="info"><div id="fleet" class="eyebrow">Flota</div>
+<h2>Spakuj, napompuj, płyń.</h2>
+<div id="cards" class="grid"><div class="card"><a href="#vela"><div class="cover"><img loading="lazy" src="asset7.webp" alt="Mera Vela na wodzie"></div><span class="row">Mera Vela<span>↗</span></span><span class="hint">Tam, gdzie dzień zmienia się w święto.</span><span class="discover">01　/　Odkryj model</span></a></div>
+<div class="card"><a href="#aurora"><div class="cover"><img loading="lazy" src="media/model-aurora.jpg" alt="Mera Aurora na wodzie"></div><span class="row">Mera Aurora<span>↗</span></span><span class="hint">Łódź, która płynie tam, gdzie kończą się drogi.</span><span class="discover">02　/　Odkryj model</span></a></div>
+<div class="card"><a href="#serenite"><div class="cover"><img loading="lazy" src="media/model-serenite.jpg" alt="Mera Sérénité na wodzie"></div><span class="row">Mera Sérénité<span>↗</span></span><span class="hint">Cisza, którą można zabrać ze sobą.</span><span class="discover">03　/　Odkryj model</span></a></div>
+</div></section>
+<section id="how-it-works" class="info"><div class="eyebrow">Jak to działa</div><h2>Z bagażnika na otwartą wodę</h2>
+<div class="grid"><div><img loading="lazy" src="media/step-inflate.jpg" alt=""><h3><span>01</span>Napompuj</h3><p>Rozłóż kadłub i podłącz pompę wysokociśnieniową. Włókna łączące warstwy materiału napinają się, a pokład staje się sztywny.</p></div><div><img loading="lazy" src="media/step-castoff.jpg" alt=""><h3><span>02</span>Wypłyń</h3><p>Wybierz spokojną zatokę albo odkryj nowy brzeg jeziora. W zależności od modelu możesz wybrać cichy napęd elektryczny lub spalinowy silnik zaburtowy.</p></div><div><img loading="lazy" src="media/step-pack.jpg" alt=""><h3><span>03</span>Spakuj</h3><p>Po powrocie na brzeg osusz łódź, spuść powietrze i zwiń kadłub do toreb transportowych. Wraca z Tobą w aucie, gotowy na kolejny wyjazd.</p></div></div></section>
+<section id="request" class="info"><div id="contact" class="eyebrow">Zaproszenie</div><h2>Opowiedz nam historię, którą chcesz przeżyć.</h2>
+<p>Bez presji, bez nachalnej sprzedaży. Porozmawiajmy o tym, gdzie chcesz pływać i który model najlepiej pasuje do Twoich planów.</p>
+<a class="under" href="mailto:contact@meraboats.com">contact@meraboats.com ↗</a>
+<form class="note" id="inquiry">
+<div class="fields"><label>Twoje imię<input name="firstName" required autocomplete="given-name" maxlength="80"></label><label>Adres e-mail<input name="email" type="email" required autocomplete="email"></label></div>
+<label>Interesujący model<select name="boat"><option>Jeszcze nie wiem</option><option>Mera Vela</option><option>Mera Aurora</option><option>Mera Sérénité</option><option id="customBoat">Moja konfiguracja</option></select></label>
+<div id="project" hidden></div>
+<label>Opowiedz nam o swoich planach<textarea rows="3" name="message" maxlength="1200"></textarea></label>
+<label class="consent"><input type="checkbox" required><span>Wyrażam zgodę na kontakt w sprawie mojego zapytania. <a href="https://meraboats.com/pl/privacy" target="_blank" rel="noopener">Polityka prywatności ↗</a></span></label>
+<div><button type="submit" class="pill solid">Rozpocznij rozmowę ↗</button><button type="button" class="under" id="copyRequest">Kopiuj zapytanie</button></div>
+<p id="mailStatus" role="status">Przycisk otworzy wiadomość w Twoim programie pocztowym.</p></form>
 </section></main>
-<footer><a href="#studio" class="logo">MERABOATS</a><button data-step="4">Podsumowanie konfiguracji ↗</button><span>Modele i wyposażenie mają charakter koncepcyjny.</span><a href="#studio">Na górę ↑</a></footer>
+<footer><a href="#studio" class="logo">MERABOATS</a><span>© 2026 <a href="https://www.pflgroup.pl">PFL Group</a></span><a href="https://meraboats.com/pl/privacy">Polityka prywatności</a><a href="https://meraboats.com/pl/cookies">Polityka cookies</a><a href="#studio">Na górę ↑</a></footer>
 </div><main id="profile" hidden></main>
 <dialog id="panel" aria-labelledby="heading">
  <div id="viewer">
@@ -468,7 +449,7 @@ html:root{--head:Outfit;--wt:260;--tracking:.07em;--hero:5.85vw;--mobile:12.4vw;
  <aside><div class="row"><button id="back">← Wróć</button><small id="count"></small><button class="close" aria-label="Zamknij">×</button></div>
  <div class="tabs"></div><h2 id="heading" tabindex="-1"></h2><div id="inside"></div>
  <button id="next" class="pill solid"></button><button id="copy" class="pill">Kopiuj zestawienie</button><p id="status" role="status"></p></aside>
-</dialog><script type="module" src="app.js"></script></html>
+</dialog><script type="module" src="app.js?v=fleet1"></script></html>
 <!--Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

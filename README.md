@@ -2,7 +2,7 @@
 
 [Strona MeraBoats](https://lukbajno-ai.github.io/meraboats/)
 
-Katalog modeli Uno, Vela i Lido z konfiguratorem 3D. Nagłówki i teksty główne korzystają z kroju Outfit, a dane techniczne z Manrope.
+Katalog modeli Vela, Aurora i Sérénité. Konfigurator 3D obejmuje Velę oraz projekty koncepcyjne Uno i Lido. Nagłówki i teksty główne korzystają z kroju Outfit, a dane techniczne z Manrope.
 
 ## Uruchomienie
 
